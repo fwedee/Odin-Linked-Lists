@@ -1,7 +1,7 @@
 {
-  "name": "Example-Typescript",
+  "name": "Odin-Linked-List",
   "version": "1.0.0",
-  "description": "",
+  "description": "Implementation for Odin Linked List exercise",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc"
